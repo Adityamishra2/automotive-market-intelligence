@@ -91,7 +91,6 @@ The dashboard supports registration analysis by manufacturer, period and fuel ca
 
 The assistant interprets launch-style questions as the first recorded registration within the available dataset, not an official launch date. Complex or unsupported questions may require the API or rephrasing.
 
-![Conversational context example](screenshots/conversation_memory.png)
 
 ![Automatic visualization](screenshots/ai_visualization.png)
 
