@@ -1,0 +1,42 @@
+﻿# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.env
+!*.env.example
+sql.env
+*.pem
+*.key
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw data and database backups
+*.xlsx
+*.xls
+*.csv
+!data/sample_data.csv
+*.dump
+*.backup
+
+# Power BI - exclude until reviewed
+*.pbix
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# IDE and system files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
