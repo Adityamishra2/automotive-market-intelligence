@@ -79,6 +79,9 @@ The dashboard supports registration analysis by manufacturer, period and fuel ca
 - **Result presentation:** tables, automatically selected visualizations, CSV downloads and database-grounded explanations.
 - **Graceful degradation:** when AI narrative generation is unavailable, query results can still be displayed.
 
+  <img width="1572" height="727" alt="Screenshot 2026-12-17 211959" src="https://github.com/user-attachments/assets/73dfa135-c879-4ef0-b639-29a8ac603907" />
+
+
 ### Example business questions
 
 - Which are the top five manufacturers in 2026?
