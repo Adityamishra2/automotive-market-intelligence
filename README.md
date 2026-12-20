@@ -10,6 +10,14 @@ Automotive registration data can answer important business questions about manuf
 
 This project combines a Power BI dashboard for visual exploration with a Streamlit-based market assistant for conversational analysis. Common questions are processed locally using deterministic SQL templates. More complex questions are routed to Gemini for SQL generation, with database validation before execution.
 
+## Project Demonstration
+
+Watch the complete video walkthrough covering
+data engineering, Power BI dashboards, conversation
+memory, hybrid AI query execution and SQL security.
+
+[Watch the project on LinkedIn](https://lnkd.in/p/gnDXkbFh)
+
 ## Project highlights
 
 | Metric | Result |
@@ -147,8 +155,6 @@ automotive-market-intelligence/
 │   └── schema.sql
 ├── etl/
 │   └── vahan_etl_pipeline.ipynb
-├── powerbi/
-│   └── Automotive_Market_Intelligence.pbix
 ├── screenshots/
 │   ├── architecture.png
 │   ├── market_overview.png
